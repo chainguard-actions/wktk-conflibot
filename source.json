@@ -1,6 +1,16 @@
 {
   "owner": "wktk",
   "repo": "conflibot",
-  "version": "",
-  "url": "https://github.com/wktk/conflibot"
+  "version": "v2.0.1",
+  "commit_sha": "cd52678df928bdcb5782840cde4cd3f16a2239b5",
+  "url": "https://github.com/wktk/conflibot",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/wktk/conflibot/v2.0.1/sha256-2cd5d9d915796b6a3c932843dd2c33289c88bff363a49cd7d41e5c78260003ae.tar.gz",
+    "sha256": "2cd5d9d915796b6a3c932843dd2c33289c88bff363a49cd7d41e5c78260003ae",
+    "size_bytes": 335769
+  }
 }
