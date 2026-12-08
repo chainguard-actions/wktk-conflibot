@@ -13,6 +13,7 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 | v1.2.0 | [`v1.2.0`](https://github.com/chainguard-actions/wktk-conflibot/tree/v1.2.0) | [`4881912`](https://github.com/wktk/conflibot/commit/4881912dc3fe459059127d667251d5b324622299) | [`HARDENING.md`](https://github.com/chainguard-actions/wktk-conflibot/blob/v1.2.0/HARDENING.md) |
 | v1.2.1 | [`v1.2.1`](https://github.com/chainguard-actions/wktk-conflibot/tree/v1.2.1) | [`59e255c`](https://github.com/wktk/conflibot/commit/59e255c49c920fd6b67471ab9ef3bf194439a3f2) | [`HARDENING.md`](https://github.com/chainguard-actions/wktk-conflibot/blob/v1.2.1/HARDENING.md) |
 | v2.0.0 | [`v2.0.0`](https://github.com/chainguard-actions/wktk-conflibot/tree/v2.0.0) | [`401bde0`](https://github.com/wktk/conflibot/commit/401bde09ac47fb11375ecf9fb663970532995776) | [`HARDENING.md`](https://github.com/chainguard-actions/wktk-conflibot/blob/v2.0.0/HARDENING.md) |
+| v2.0.1 | [`v2.0.1`](https://github.com/chainguard-actions/wktk-conflibot/tree/v2.0.1) | [`cd52678`](https://github.com/wktk/conflibot/commit/cd52678df928bdcb5782840cde4cd3f16a2239b5) | [`HARDENING.md`](https://github.com/chainguard-actions/wktk-conflibot/blob/v2.0.1/HARDENING.md) |
 
 ## Privacy
 
